@@ -158,7 +158,7 @@ void MainWindow::bangunTampilan()
         node->setData(0, PERAN_ID, b.id);      // simpan id berkas di item ini
 
         // ---- Tandai jika file hilang: abu-abu + tulisan "(hilang)" ----
-        if (find(idHilang.begin(), idHilang.end(), b.id) != idHilang.end()) {
+        if (std::find(idHilang.begin(), idHilang.end(), b.id) != idHilang.end()) {
             node->setText(0, bagian.last() + " (hilang)");
             node->setForeground(0, QBrush(Qt::gray));
         }
